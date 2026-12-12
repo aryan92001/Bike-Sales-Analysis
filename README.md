@@ -1,10 +1,22 @@
-# 🚴 Bike Sales Analysis | Power BI Dashboard
+# Bike Sales Analysis | Power BI Dashboard
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Data Analytics](https://img.shields.io/badge/Data%20Analytics-Business%20Intelligence-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
+## Skills Used
 
-## 📌 Project Overview
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Data Visualization](https://img.shields.io/badge/Data%20Visualization-3498DB?style=for-the-badge)
+![Dashboard Design](https://img.shields.io/badge/Dashboard%20Design-8E44AD?style=for-the-badge)
+![KPI Analysis](https://img.shields.io/badge/KPI%20Analysis-16A085?style=for-the-badge)
+![Sales Analysis](https://img.shields.io/badge/Sales%20Analysis-2E86C1?style=for-the-badge)
+![Revenue Analysis](https://img.shields.io/badge/Revenue%20Analysis-27AE60?style=for-the-badge)
+![Trend Analysis](https://img.shields.io/badge/Trend%20Analysis-E67E22?style=for-the-badge)
+![Product Analysis](https://img.shields.io/badge/Product%20Analysis-9B59B6?style=for-the-badge)
+![Geographical Analysis](https://img.shields.io/badge/Geographical%20Analysis-1ABC9C?style=for-the-badge)
+![Data Filtering](https://img.shields.io/badge/Data%20Filtering-34495E?style=for-the-badge)
+![Interactive Reporting](https://img.shields.io/badge/Interactive%20Reporting-E74C3C?style=for-the-badge)
+![Drill Through Analysis](https://img.shields.io/badge/Drill--Through%20Analysis-795548?style=for-the-badge)
+![Custom Visuals](https://img.shields.io/badge/Custom%20Visuals-607D8B?style=for-the-badge)
+
+## Project Overview
 
 **Bike Sales Analysis** is an interactive Business Intelligence project developed using Microsoft Power BI to analyze bike sales performance from multiple business perspectives.
 
@@ -14,9 +26,7 @@ The dashboard provides a consolidated view of important business metrics, includ
 
 The primary objective of this project is to demonstrate how Power BI can be used to monitor business performance, understand sales patterns, evaluate financial performance, and support data-driven decision-making.
 
----
-
-## 🎯 Project Objectives
+## Project Objectives
 
 The major objectives of this project are:
 
@@ -33,7 +43,7 @@ The major objectives of this project are:
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Tool / Technology | Purpose |
 |---|---|
@@ -47,7 +57,7 @@ The major objectives of this project are:
 
 ---
 
-## 📊 Dashboard Pages & Analysis
+## Dashboard Pages & Analysis
 
 This Power BI report contains three publicly visible analytical pages. Each page focuses on a different aspect of business performance.
 
@@ -157,7 +167,7 @@ The geographical dashboard helps provide a location-based perspective on busines
 
 ---
 
-## 📈 Key Business Metrics
+## Key Business Metrics
 
 The project uses several important business metrics to evaluate overall performance.
 
@@ -177,7 +187,7 @@ These metrics provide a foundation for understanding business performance from b
 
 ---
 
-## 🧩 Data Model & Tables
+## Data Model & Tables
 
 The Power BI file contains a multi-table data model organized around sales transactions and supporting analytical dimensions.
 
@@ -203,7 +213,7 @@ The model includes the following tables, identified from the report's model stru
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 The following repository structure is recommended for organizing and maintaining this project on GitHub.
 
@@ -252,11 +262,7 @@ Bike-Sales-Analysis/
 - `Documentation/`: Contains additional project documentation and analytical explanations.
 - `Assets/`: Contains project-related images and branding resources.
 
-*Note: This is the recommended GitHub folder structure. The optional CSV, documentation, and screenshot files should be added separately if they are available. They are not being represented as extracted files from the uploaded PBIX.*
-
----
-
-## ⚙️ Dashboard Features
+## Dashboard Features
 
 The project incorporates several Power BI functionalities to improve analytical flexibility and user experience.
 
@@ -291,7 +297,7 @@ The report uses multiple visualization types, including:
 
 ---
 
-## 💡 Business Value
+## Business Value
 
 This project demonstrates how interactive dashboards can help businesses monitor performance and make informed decisions.
 
@@ -319,51 +325,7 @@ Country- and region-level analysis helps businesses understand how revenue is di
 
 KPI cards and target comparisons make it easier to monitor business performance and identify areas requiring attention.
 
----
-
-## 🚀 How to Run This Project
-
-Follow these steps to explore the Power BI dashboard on your local system.
-
-**Step 1: Clone the Repository**
-
-Open your terminal or command prompt and execute:
-
-```bash
-git clone https://github.com/your-username/Bike-Sales-Analysis.git
-```
-
-**Step 2: Open the Project Folder**
-
-```bash
-cd Bike-Sales-Analysis
-```
-
-**Step 3: Open the Power BI File**
-
-Navigate to the `PowerBI` folder and open:
-
-```text
-Bike Analysis Project Done.pbix
-```
-
-**Step 4: Use Power BI Desktop**
-
-Open the file using Microsoft Power BI Desktop.
-
-**Step 5: Explore the Dashboard**
-
-Navigate through the three visible report pages:
-
-1. Executive Dashboard
-2. Orders & Products
-3. Map Visuals
-
-Use the available slicers and interactive visuals to explore different aspects of business performance.
-
----
-
-## 📌 Project Highlights
+## Project Highlights
 
 - Developed an interactive Power BI dashboard for bike sales analysis.
 - Consolidated financial and operational KPIs into an executive-level dashboard.
@@ -375,23 +337,8 @@ Use the available slicers and interactive visuals to explore different aspects o
 - Used multiple visualization techniques to improve analytical presentation.
 - Organized the project around a multi-table data model.
 
----
 
-## 🔮 Future Enhancements
-
-The project can be extended further through the following improvements:
-
-- Add additional year-over-year and month-over-month performance comparisons.
-- Introduce more detailed product profitability analysis.
-- Develop customer purchasing behavior analysis.
-- Incorporate return-rate and return-value analysis.
-- Add deeper geographical performance comparisons.
-- Introduce forecasting for future revenue and sales trends.
-- Enhance the dashboard with additional drill-through analytical views.
-
----
-
-## 🧠 Skills Demonstrated
+## Skills Demonstrated
 
 Through this project, the following technical and analytical skills are demonstrated:
 
@@ -410,11 +357,9 @@ Through this project, the following technical and analytical skills are demonstr
 - Interactive Reporting
 - Business Data Interpretation
 
----
-
 ## 👨‍💻 Author
 
-**Arjun Singh**
+**Aryan Kumar**
 
 Aspiring Data Analyst | Power BI | Microsoft Excel | SQL | Data Visualization
 
