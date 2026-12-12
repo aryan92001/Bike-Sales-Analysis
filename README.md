@@ -1,527 +1,436 @@
-# Bike Sales Analysis | Power BI Project
+# 🚴 Bike Sales Analysis | Power BI Dashboard
 
-<p align="center">
-  <img src="images/bike-sales-banner.png" alt="Bike Sales Analysis banner" width="100%">
-</p>
-
-<h1 align="center">🚴 Bike Sales Analysis Dashboard</h1>
-
-<p align="center">
-  An interactive Power BI project exploring sales performance, revenue, expenses, profit, returns, products, customers, and geographical trends.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/DAX-Measures-512BD4?style=for-the-badge" alt="DAX">
-  <img src="https://img.shields.io/badge/Data%20Modeling-Relationships-0078D4?style=for-the-badge" alt="Data Modeling">
-  <img src="https://img.shields.io/badge/Interactive-Dashboards-217346?style=for-the-badge" alt="Interactive Dashboards">
-</p>
-
----
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-Business%20Intelligence-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
 
 ## 📌 Project Overview
 
-The **Bike Sales Analysis** project is an interactive business intelligence solution developed entirely in **Microsoft Power BI**. It is designed to explore bike sales performance from multiple business perspectives, including revenue, expenses, profit, orders, returns, product categories, customer segments, and geographical distribution.
+**Bike Sales Analysis** is an interactive Business Intelligence project developed using Microsoft Power BI to analyze bike sales performance from multiple business perspectives.
 
-The report brings together sales, returns, customer, product, calendar, and territory information in a multi-table data model. DAX measures are used to calculate key performance indicators and time-based metrics, while interactive slicers and report visuals allow users to explore the results from different angles.
+The project focuses on transforming sales-related data into meaningful business insights through interactive dashboards, data visualizations, KPIs, geographical analysis, and performance tracking.
 
-The project contains **11 report pages**, including executive dashboards, dedicated financial analysis pages, product and order analysis, map-based exploration, a treemap, and an animated bar chart race.
+The dashboard provides a consolidated view of important business metrics, including total revenue, total expenses, total profit, total orders, and quantity sold. It also allows users to explore product performance, customer characteristics, geographical distribution, and revenue trends over time.
 
-### Project at a Glance
+The primary objective of this project is to demonstrate how Power BI can be used to monitor business performance, understand sales patterns, evaluate financial performance, and support data-driven decision-making.
 
-| Item | Details |
-|---|---|
-| Project | Bike Sales Analysis |
-| Business domain | Retail / Bicycle Sales |
-| Primary tool | Microsoft Power BI Desktop |
-| Report file | `Bike Analysis Project Done.pbix` |
-| Data model | Multi-table model |
-| Main analytical areas | Sales, Revenue, Expenses, Profit, Returns, Customers, Products, Territories |
-| Report pages | 11 |
-| Main calculation language | DAX |
-| Report experience | Interactive dashboards, slicers, KPIs, and custom visuals |
+---
 
 ## 🎯 Project Objectives
 
-The main objectives of this project are to:
+The major objectives of this project are:
 
-- Monitor overall bike sales and order performance.
-- Analyze revenue, expenses, and profit.
-- Track product sales and returns across categories and subcategories.
-- Compare sales performance across products and product colors.
-- Understand customer segments using demographic attributes.
-- Analyze weekday and weekend order patterns.
-- Explore sales and return performance across territories and countries.
-- Monitor financial performance using time-based calculations.
-- Compare actual performance against target measures where configured.
-- Build interactive dashboards that support business exploration and decision-making.
+- Analyze overall business performance through key financial and operational KPIs.
+- Monitor total revenue, expenses, and profit.
+- Evaluate order performance and quantity sold.
+- Analyze revenue trends across different time periods.
+- Understand product and model-level sales performance.
+- Identify customer segments using demographic attributes.
+- Analyze geographical sales distribution across countries, regions, and continents.
+- Compare actual financial performance against predefined business targets.
+- Provide interactive filtering capabilities for more detailed analysis.
+- Develop a consolidated business dashboard for effective decision-making.
 
-## 🧰 Tools & Technologies
+---
+
+## 🛠️ Tools & Technologies
 
 | Tool / Technology | Purpose |
 |---|---|
-| **Microsoft Power BI Desktop** | Report development and dashboard creation |
-| **Power Query** | Data preparation and transformation within the Power BI workflow |
-| **DAX** | Measures and analytical calculations |
-| **Data Modeling** | Organizing tables and analytical relationships |
-| **Power BI Slicers** | Interactive filtering |
-| **Power BI KPI and Card visuals** | Monitoring business metrics |
-| **Power BI Charts and Maps** | Visual analysis of trends, comparisons, and geography |
-| **Custom Visuals** | Scrolling text and animated bar chart race |
+| Microsoft Power BI Desktop | Dashboard development and data visualization |
+| Power Query | Data transformation and preparation |
+| DAX | Measures, calculations, and KPI development |
+| Data Modeling | Organizing analytical tables and relationships |
+| Custom Visuals | Enhanced data visualization |
+| Interactive Slicers | Dynamic filtering and analysis |
+| GitHub | Project documentation and version control |
 
-## 🗂️ Repository Structure
+---
 
-The following is the recommended structure for this GitHub repository. Add your screenshots to the `images` folder using the suggested filenames. The PBIX file is the project file supplied with this repository.
+## 📊 Dashboard Pages & Analysis
+
+This Power BI report contains three publicly visible analytical pages. Each page focuses on a different aspect of business performance.
+
+### 1. Executive Dashboard
+
+The Executive Dashboard provides a consolidated overview of the business's financial and operational performance.
+
+It brings together important KPIs, performance indicators, trends, and customer and geographical analysis in a single view.
+
+**Key KPIs:**
+
+- Total Revenue
+- Total Expenses
+- Total Profit
+- Total Orders
+- Quantity Sold
+
+**Key Analytical Areas:**
+
+**Financial Performance**
+- Monitor total revenue generated by the business.
+- Analyze overall business expenses.
+- Evaluate total profit.
+- Compare revenue, expenses, and profit against their respective targets.
+
+**Sales Trend Analysis**
+- Analyze revenue and order trends over time.
+- Explore performance using the calendar hierarchy.
+- Understand changes in business performance across different periods.
+
+**Geographical Performance**
+- Analyze revenue and order distribution across continents and countries.
+- Explore geographical performance through a country-level breakdown.
+
+**Customer Segmentation**
+- Analyze business performance by customer occupation.
+- Explore customer education-level segments.
+
+**Product Analysis**
+- Filter business performance by product category and subcategory.
+- Explore individual products and their contribution to business performance.
+
+**Interactive Filters:**
+- Date
+- Country
+- Product Name
+- Product Category
+- Product Subcategory
+- Customer Occupation
+- Customer Education Level
+
+### 2. Orders & Products
+
+The Orders & Products dashboard focuses on sales trends, product performance, revenue growth, and customer-related expense analysis.
+
+It provides a more detailed perspective on how products and orders contribute to overall business performance.
+
+**Key Analytical Areas:**
+
+**Revenue Trend Analysis**
+- Analyze revenue changes over time.
+- Evaluate revenue performance across different years.
+- Monitor the rate of change of revenue.
+
+**Product Model Analysis**
+- Compare revenue generated by different product models.
+- Identify product models contributing to overall revenue.
+- Understand differences in product-level performance.
+
+**Revenue Target Analysis**
+- Compare actual revenue against the target revenue.
+- Monitor progress toward revenue goals.
+
+**Customer Occupation & Expenses**
+- Analyze expenses across different customer occupation categories.
+- Understand the distribution of expenses among customer segments.
+
+**Geographical Order Analysis**
+- Explore quantity sold across different countries.
+- Analyze geographical variations in order volume.
+
+**Interactive Filters:**
+- Date
+- Product Category
+
+### 3. Map Visuals
+
+The Map Visuals page provides a geographical perspective on business revenue and product performance.
+
+It uses geographical visualization to explore the distribution of revenue across different locations.
+
+**Key Analytical Areas:**
+
+- Analyze revenue distribution across countries.
+- Explore regional revenue performance.
+- Examine product-level revenue across geographical locations.
+- Understand how revenue is distributed across different markets.
+- Identify geographical variations in product sales performance.
+
+**Analytical Dimensions:**
+- Country
+- Region
+- Product Name
+- Revenue
+
+The geographical dashboard helps provide a location-based perspective on business performance and supports the identification of markets that contribute to overall revenue.
+
+---
+
+## 📈 Key Business Metrics
+
+The project uses several important business metrics to evaluate overall performance.
+
+| Metric | Description |
+|---|---|
+| Total Revenue | Overall revenue generated from sales |
+| Total Expenses | Total expenses associated with business operations |
+| Total Profit | Overall profit generated by the business |
+| Total Orders | Total number of orders recorded |
+| Quantity Sold | Total quantity of products sold |
+| Target Revenue | Revenue goal established for performance comparison |
+| Target Expenses | Expense target used for performance monitoring |
+| Target Profit | Profit goal used for performance comparison |
+| Rate of Change of Revenue | Measures changes in revenue over time |
+
+These metrics provide a foundation for understanding business performance from both financial and operational perspectives.
+
+---
+
+## 🧩 Data Model & Tables
+
+The Power BI file contains a multi-table data model organized around sales transactions and supporting analytical dimensions.
+
+The model includes the following tables, identified from the report's model structure:
+
+| No. | Table Name | Analytical Purpose |
+|---:|---|---|
+| 1 | BikeSalesAnalysis_Dataset | Main dataset |
+| 2 | Calendar | Date-based analysis |
+| 3 | Customers | Customer segmentation |
+| 4 | ProductCategories | Product category analysis |
+| 5 | Products | Product and model analysis |
+| 6 | ProductSubcategories | Product subcategory analysis |
+| 7 | Returns | Returns-related data |
+| 8 | Sales2015 | Sales data for 2015 |
+| 9 | Sales2016 | Sales data for 2016 |
+| 10 | Sales2017 | Sales data for 2017 |
+| 11 | SalesRecord | Sales records |
+| 12 | Territories | Geographical analysis |
+| 13 | Measure Table | Centralized business measures |
+
+**Note:** The table names above represent the model structure. The README does not claim that every table is directly displayed in the three visible dashboard pages.
+
+---
+
+## 📂 Repository Structure
+
+The following repository structure is recommended for organizing and maintaining this project on GitHub.
 
 ```text
 Bike-Sales-Analysis/
 │
 ├── README.md
 │
-├── Bike Analysis Project Done.pbix
+├── PowerBI/
+│   └── Bike Analysis Project Done.pbix
 │
-├── images/
-│   ├── bike-sales-banner.png
-│   ├── executive-dashboard.png
-│   ├── executive-dashboard-2.png
-│   ├── revenue-analysis.png
-│   ├── expenses-analysis.png
-│   ├── profit-analysis.png
-│   ├── orders-and-products.png
-│   ├── map-visuals.png
-│   ├── treemap-analysis.png
-│   └── animated-bar-chart-race.png
+├── Dataset/
+│   ├── BikeSalesAnalysis_Dataset.csv
+│   ├── Customers.csv
+│   ├── Products.csv
+│   ├── ProductCategories.csv
+│   ├── ProductSubcategories.csv
+│   ├── Territories.csv
+│   ├── Calendar.csv
+│   ├── Returns.csv
+│   ├── Sales2015.csv
+│   ├── Sales2016.csv
+│   ├── Sales2017.csv
+│   └── SalesRecord.csv
 │
-└── data/
-    └── source-data-file
+├── Dashboard-Screenshots/
+│   ├── Executive-Dashboard.png
+│   ├── Orders-and-Products.png
+│   └── Map-Visuals.png
+│
+├── Documentation/
+│   ├── Project-Overview.md
+│   ├── Data-Dictionary.md
+│   └── Business-Insights.md
+│
+└── Assets/
+    └── Project-Logo.png
 ```
 
-**Repository notes:**
-- `README.md` documents the project, data model, report pages, and analytical capabilities.
-- `Bike Analysis Project Done.pbix` is the Power BI report file.
-- `images/` contains dashboard screenshots used to preview the project on GitHub.
-- `data/` is optional. The uploaded PBIX is the report artifact; separate source data files were not included with the file provided for this README.
-
-## 🧱 Data Model & Tables
-
-The Power BI file contains the following model tables:
-
-| Table | Role / Analytical use |
-|---|---|
-| `BikeSalesAnalysis_Dataset` | Bike sales dataset table |
-| `Calendar` | Date dimension for time-based analysis |
-| `Customers` | Customer and demographic analysis |
-| `ProductCategories` | Product category-level analysis |
-| `ProductSubcategories` | Product subcategory-level analysis |
-| `Products` | Product-level analysis, including product attributes |
-| `Territories` | Geographic and territory-level analysis |
-| `SalesRecord` | Sales transaction analysis |
-| `Returns` | Returned product and return quantity analysis |
-| `Sales2015` | Year-specific sales table |
-| `Sales2016` | Year-specific sales table |
-| `Sales2017` | Year-specific sales table |
-| `Measure Table` | Central location for report measures |
-
-The model supports analysis across sales, returns, dates, products, customers, and territories. The report uses fields from these tables in its visuals and calculations.
-
-### Main Analytical Dimensions
-
-- **Date:** Date, year, quarter, month, month name, day name, and variation.
-- **Customer:** Occupation and education level.
-- **Product:** Product name, model name, product color, category, and subcategory.
-- **Geography:** Country and territory.
-- **Transactions:** Orders, quantities, sales, and returns.
-
-## 📊 Report Pages & Dashboard Walkthrough
-
-The PBIX file contains 11 report pages. Their page names and the visuals configured on them are summarized below.
-
-### 1. Page 1 – Sales & Returns Overview
-
-This page includes measures and summaries related to bike sales and product returns.
-
-**Analysis includes:**
-- Bike sold quantity.
-- Bike returns.
-- Return rate and bike return rate.
-- Total orders and revenue.
-- Product category and subcategory comparisons.
-- Quantity sold and return quantity.
-
-**Purpose:** To provide an overview of sales and return performance across product categories.
-
-### 2. Page 2 – Orders & Performance Overview
-
-This page brings together order, quantity, financial, and territory-related metrics.
-
-**Analysis includes:**
-- Total orders.
-- Weekday orders and weekend orders.
-- Quantity sold.
-- Revenue, expenses, and profit.
-- Bulk orders and regular orders.
-- Product-color analysis, including red-color quantity sold.
-- Day-wise order summaries.
-- Territory-level sales and return summaries.
-
-**Purpose:** To explore order patterns, sales quantities, and business performance.
-
-### 3. Revenue Analysis
-
-The Revenue page focuses on revenue performance and product contribution.
-
-**Analysis includes:**
-- Orders by product category, subcategory, and product.
-- Returns by category, subcategory, and product.
-- Revenue trends over time.
-- Year-to-date (YTD) revenue.
-- Quarter-to-date (QTD) revenue.
-- Month-to-date (MTD) revenue.
-- Previous month revenue.
-- 10-day rolling revenue.
-- Revenue variation and target revenue KPI.
-
-**Purpose:** To monitor revenue performance and understand which product groups contribute to business activity.
-
-### 4. Expenses Analysis
-
-The Expenses page focuses on expense trends and time-based expense measures.
-
-**Analysis includes:**
-- Total expenses.
-- YTD expenses.
-- QTD expenses.
-- MTD expenses.
-- Previous month expenses.
-- 60-day rolling expenses.
-- Expense variation.
-- Target expenses KPI.
-
-**Purpose:** To track expenses over time and compare current performance with configured targets.
-
-### 5. Profit Analysis
-
-The Profit page is dedicated to profitability and time-based profit tracking.
-
-**Analysis includes:**
-- Total profit.
-- YTD profit.
-- QTD profit.
-- MTD profit.
-- Previous month profit.
-- 90-day rolling profit.
-- Profit variation.
-- Target profit KPI.
-
-**Purpose:** To monitor profitability across different reporting periods.
-
-### 6. Executive Dashboard
-
-The Executive Dashboard consolidates key business metrics into one view.
-
-**Analysis includes:**
-- Revenue.
-- Expenses.
-- Profit.
-- Quantity sold.
-- Total orders.
-- Territory-level revenue and order summaries.
-- Revenue trend and total orders over time.
-- Target revenue, target expenses, and target profit KPIs.
-- Filters for date, country, product, category, subcategory, occupation, and education level.
-
-**Purpose:** To give users a high-level view of overall business performance with interactive filtering.
-
-### 7. Executive Dashboard 2
-
-This page provides another executive-level view with additional performance indicators.
-
-**Analysis includes:**
-- Revenue.
-- Expenses.
-- Profit.
-- Return rate.
-- Revenue target gauge.
-- Revenue and order trend.
-- Territory-level revenue and orders.
-- Product category and product color filters.
-
-**Purpose:** To provide an alternative executive view emphasizing financial performance and returns.
-
-### 8. Orders & Products
-
-This page focuses on product-level and order-related trends.
-
-**Analysis includes:**
-- Revenue and rate of change of revenue by product.
-- Revenue by product model over time.
-- Product category filtering.
-- Date filtering.
-- Revenue target gauge.
-- Expense distribution by customer occupation.
-- Quantity sold across countries and time.
-
-**Purpose:** To explore product performance, customer-related expense patterns, and geographical sales trends.
-
-### 9. Map Visuals
-
-This page uses a map visual to explore sales geographically.
-
-**Analysis includes:**
-- Geographic territories.
-- Product-level context.
-- Revenue by location.
-
-**Purpose:** To view the geographic distribution of sales performance.
-
-### 10. TreeMap
-
-The TreeMap page uses a treemap visual to analyze revenue by product color.
-
-**Analysis includes:**
-- Product color.
-- Revenue contribution.
-
-**Purpose:** To compare product-color groups using a space-based visual.
-
-### 11. Animated Bar Chart Race
-
-This page contains an animated bar chart race custom visual.
-
-**Analysis includes:**
-- Revenue.
-- Product color.
-- Date variation.
-
-**Purpose:** To explore how revenue rankings or values change over time through an animated visual.
-
-## 📈 Key Performance Indicators & Measures
-
-The report contains a dedicated `Measure Table` and uses named measures across its pages.
-
-### Sales & Order Metrics
-
-- Total Orders
-- Quantity Sold
-- Bike Sold
-- Weekend Orders
-- Weekday Orders
-- Total Bulk Order
-- Total Regular Order
-
-### Revenue Metrics
-
-- Revenue
-- YTD Revenue
-- QTD Revenue
-- MTD Revenue
-- Previous Month Revenue
-- 10 Days Rolling Revenue
-- Target Revenue
-- Rate of Change of Revenue
-
-### Expense Metrics
-
-- Expenses
-- YTD Expenses
-- QTD Expenses
-- MTD Expenses
-- Previous Month Expenses
-- 60 Days Rolling Expenses
-- Target Expenses
-
-### Profit Metrics
-
-- Profit
-- YTD Profit
-- QTD Profit
-- MTD Profit
-- Previous Month Profit
-- 90 Days Rolling Profit
-- Target Profit
-
-### Return Metrics
-
-- Bike Returns
-- Return Rate
-- Bike Return Rate
-- Total Returns
-- Return Quantity
-
-These measures support the report's KPI cards, trend visuals, product comparisons, and financial analysis.
-
-## 📅 Time-Based Analysis
-
-The `Calendar` table is used in the report for date-based analysis. The report includes multiple time-intelligence measures and period comparisons.
-
-| Time calculation | Report use |
-|---|---|
-| YTD | Cumulative performance from the start of the year |
-| QTD | Cumulative performance from the start of the quarter |
-| MTD | Cumulative performance from the start of the month |
-| Previous Month | Comparison with the previous month |
-| Rolling 10 Days | Short-term revenue trend |
-| Rolling 60 Days | Short-term expense trend |
-| Rolling 90 Days | Short-term profit trend |
-
-These measures make it possible to explore performance across different time windows rather than relying only on overall totals.
-
-## 🎛️ Interactivity & User Experience
-
-The report includes interactive slicers and filtering controls to help users explore the data.
-
-Filters configured in the report include:
-
-- Date
-- Country
-- Product name
-- Product category
-- Product subcategory
-- Product color
-- Occupation
-- Education level
-
-The report also includes a map drillthrough page configured with Country as its drillthrough field.
-
-This interactive design allows users to move from high-level KPIs to more detailed product, customer, date, and territory analysis.
-
-## 📊 Visualizations Used
-
-The report uses a range of standard and custom Power BI visuals:
-
-| Visual | Purpose |
-|---|---|
-| KPI | Track performance against configured targets |
-| Card | Display important business metrics |
-| Gauge | Show progress toward a target |
-| Line chart | Analyze trends over time |
-| Column chart | Compare product and category performance |
-| Donut chart | Explore distributions |
-| Ribbon chart | Compare changing rankings or contributions |
-| Map | Explore geographical sales |
-| Treemap | Compare revenue across product-color groups |
-| Matrix / Pivot-style visual | Summarize data across multiple dimensions |
-| Animated bar chart race | Explore changes over time |
-| Scrolling text | Present scrolling information |
-
-The PBIX also includes custom visual packages for scrolling text and an animated bar chart race.
-
-## 💡 Business Questions Explored
-
-This project is designed to help explore questions such as:
-
-1. What is the overall revenue, expense, and profit performance?
-2. How many orders and units have been recorded?
-3. Which product categories and subcategories contribute to orders and returns?
-4. How does revenue change over time?
-5. How do expenses and profit perform across different time periods?
-6. How do weekday and weekend orders compare?
-7. Which product colors contribute to sales quantity?
-8. How do customer occupation and education filters affect the analysis?
-9. How is revenue distributed across countries and territories?
-10. How does the return rate vary across products and product groups?
-11. How does product revenue performance change over time?
-12. How does actual performance compare with configured KPI targets?
-
-## 🔍 Analytical Approach
-
-The project follows a business intelligence workflow:
-
-1. **Data organization:** Work with the sales, returns, customer, product, calendar, and territory tables available in the Power BI model.
-2. **Data modeling:** Use a multi-table model to support analysis across different business dimensions.
-3. **Measure creation:** Use DAX measures for sales, returns, revenue, expenses, profit, and time-based calculations.
-4. **KPI development:** Display key business measures using cards, KPI visuals, and gauges.
-5. **Visual analysis:** Use charts, maps, treemaps, and custom visuals to explore patterns.
-6. **Interactive reporting:** Add slicers and drillthrough functionality to support detailed exploration.
-7. **Business interpretation:** Use the report to investigate sales performance, product contribution, customer segments, returns, and financial trends.
-
-## 🧠 Skills Demonstrated
-
-- Microsoft Power BI Desktop
-- Power Query
-- Data Cleaning and Transformation
-- Data Modeling
-- DAX Measures
-- Time Intelligence
-- KPI Development
-- Interactive Dashboard Design
-- Slicers and Filters
-- Drillthrough
-- Sales Performance Analysis
-- Revenue Analysis
-- Expense Analysis
-- Profitability Analysis
-- Product Analysis
-- Customer Segmentation
-- Return Rate Analysis
-- Geographical Analysis
-- Data Visualization
-- Business Intelligence Reporting
-
-## 🖼️ Dashboard Preview
-
-Add screenshots of your actual report pages to the `images/` folder and use the following Markdown to display them.
-
-### Executive Dashboard
-
-![Executive Dashboard](images/executive-dashboard.png)
-
-### Revenue Analysis
-
-![Revenue Analysis](images/revenue-analysis.png)
-
-### Expenses Analysis
-
-![Expenses Analysis](images/expenses-analysis.png)
-
-### Profit Analysis
-
-![Profit Analysis](images/profit-analysis.png)
-
-### Orders & Products
-
-![Orders and Products](images/orders-and-products.png)
-
-### Map Visuals
-
-![Map Visuals](images/map-visuals.png)
-
-### TreeMap
-
-![TreeMap](images/treemap-analysis.png)
-
-### Animated Bar Chart Race
-
-![Animated Bar Chart Race](images/animated-bar-chart-race.png)
-
-> Replace the sample image paths with the exact screenshot filenames you upload. The image files are not included automatically by this README.
-
-## 🚀 How to Open the Project
-
-1. Download or clone this GitHub repository.
-2. Make sure Microsoft Power BI Desktop is installed.
-3. Open `Bike Analysis Project Done.pbix` in Power BI Desktop.
-4. If Power BI requests access to an external data source, configure the required source connection and refresh the data.
-5. Explore the report pages using the page navigation and slicers.
-6. If a custom visual is unavailable in your Power BI environment, install or enable the required visual where permitted.
-
-**Note:** The PBIX file was the project artifact provided for this README. Separate source data files and external connection details were not supplied here, so refresh requirements may depend on the original data source configuration.
-
-## 📌 Project Outcome
-
-This project demonstrates the use of Power BI to build a multi-page, interactive sales analytics report. It brings together financial KPIs, product and customer analysis, returns, time-based measures, and geographical exploration in one report.
-
-The project showcases practical business intelligence skills, including data modeling, DAX calculations, KPI reporting, interactive filtering, and data visualization.
-
-## 👤 Author
-
-**Your Name**
-
-- GitHub: [Add your GitHub profile link](https://github.com/)
-- LinkedIn: [Add your LinkedIn profile link](https://www.linkedin.com/)
+**Repository organization:**
+
+- `README.md`: Main project documentation and overview.
+- `PowerBI/`: Contains the Power BI project file.
+- `Dataset/`: Contains the source data files, if distributed separately.
+- `Dashboard-Screenshots/`: Contains screenshots of the three visible dashboard pages.
+- `Documentation/`: Contains additional project documentation and analytical explanations.
+- `Assets/`: Contains project-related images and branding resources.
+
+*Note: This is the recommended GitHub folder structure. The optional CSV, documentation, and screenshot files should be added separately if they are available. They are not being represented as extracted files from the uploaded PBIX.*
 
 ---
 
-<p align="center">
-  <b>⭐ If you find this project useful, consider giving this repository a star!</b>
-</p>
+## ⚙️ Dashboard Features
+
+The project incorporates several Power BI functionalities to improve analytical flexibility and user experience.
+
+### Interactive Data Filtering
+Users can filter dashboard information using different slicers, including date, country, product, customer occupation, and product categories.
+
+### KPI Monitoring
+Important business indicators are presented through KPI cards and visual indicators for quick performance assessment.
+
+### Target vs Actual Analysis
+Actual revenue, expenses, and profit can be evaluated against their corresponding targets.
+
+### Time-Based Analysis
+The calendar hierarchy supports analysis across different time levels, including year, quarter, month, and day.
+
+### Geographical Visualization
+Map-based analysis helps users explore revenue and product performance across geographical markets.
+
+### Advanced Visualizations
+The report uses multiple visualization types, including:
+
+- KPI Cards
+- Line Charts
+- Clustered Column Charts
+- Donut Charts
+- Ribbon Charts
+- Gauge Charts
+- Pivot Tables
+- Geographical Maps
+- Interactive Slicers
+- Custom Scrolling Text Visual
+
+---
+
+## 💡 Business Value
+
+This project demonstrates how interactive dashboards can help businesses monitor performance and make informed decisions.
+
+**1. Financial Decision-Making**
+
+Monitoring revenue, expenses, and profit helps management evaluate financial performance and compare results against business targets.
+
+**2. Sales Performance Monitoring**
+
+Analyzing order volumes, quantity sold, and revenue trends helps identify changes in sales activity.
+
+**3. Product Performance Evaluation**
+
+Product and model-level analysis helps businesses understand which products contribute to revenue generation.
+
+**4. Customer Understanding**
+
+Customer occupation and education-level analysis provides an additional perspective on customer segmentation.
+
+**5. Geographical Market Analysis**
+
+Country- and region-level analysis helps businesses understand how revenue is distributed across geographical markets.
+
+**6. Business Performance Tracking**
+
+KPI cards and target comparisons make it easier to monitor business performance and identify areas requiring attention.
+
+---
+
+## 🚀 How to Run This Project
+
+Follow these steps to explore the Power BI dashboard on your local system.
+
+**Step 1: Clone the Repository**
+
+Open your terminal or command prompt and execute:
+
+```bash
+git clone https://github.com/your-username/Bike-Sales-Analysis.git
+```
+
+**Step 2: Open the Project Folder**
+
+```bash
+cd Bike-Sales-Analysis
+```
+
+**Step 3: Open the Power BI File**
+
+Navigate to the `PowerBI` folder and open:
+
+```text
+Bike Analysis Project Done.pbix
+```
+
+**Step 4: Use Power BI Desktop**
+
+Open the file using Microsoft Power BI Desktop.
+
+**Step 5: Explore the Dashboard**
+
+Navigate through the three visible report pages:
+
+1. Executive Dashboard
+2. Orders & Products
+3. Map Visuals
+
+Use the available slicers and interactive visuals to explore different aspects of business performance.
+
+---
+
+## 📌 Project Highlights
+
+- Developed an interactive Power BI dashboard for bike sales analysis.
+- Consolidated financial and operational KPIs into an executive-level dashboard.
+- Analyzed revenue, expenses, profit, orders, and quantity sold.
+- Implemented target-based financial performance monitoring.
+- Explored revenue trends and product model performance.
+- Incorporated customer segmentation analysis.
+- Developed geographical revenue and product analysis.
+- Used multiple visualization techniques to improve analytical presentation.
+- Organized the project around a multi-table data model.
+
+---
+
+## 🔮 Future Enhancements
+
+The project can be extended further through the following improvements:
+
+- Add additional year-over-year and month-over-month performance comparisons.
+- Introduce more detailed product profitability analysis.
+- Develop customer purchasing behavior analysis.
+- Incorporate return-rate and return-value analysis.
+- Add deeper geographical performance comparisons.
+- Introduce forecasting for future revenue and sales trends.
+- Enhance the dashboard with additional drill-through analytical views.
+
+---
+
+## 🧠 Skills Demonstrated
+
+Through this project, the following technical and analytical skills are demonstrated:
+
+- Power BI Dashboard Development
+- Data Visualization
+- Business Intelligence
+- Data Modeling
+- DAX Measures
+- Power Query
+- KPI Development
+- Sales Performance Analysis
+- Financial Analysis
+- Customer Segmentation
+- Product Performance Analysis
+- Geographical Analysis
+- Interactive Reporting
+- Business Data Interpretation
+
+---
+
+## 👨‍💻 Author
+
+**Arjun Singh**
+
+Aspiring Data Analyst | Power BI | Microsoft Excel | SQL | Data Visualization
+
+This project represents my practical work in developing interactive Business Intelligence dashboards and transforming business data into meaningful analytical reports.
+
+---
+
+## ⭐ Support
+
+If you find this project useful or interesting, consider giving this repository a ⭐ on GitHub.
+
+Your feedback and suggestions are always welcome!
+
+---
+
+**Project:** Bike Sales Analysis  
+**Technology:** Microsoft Power BI  
+**Project Type:** Business Intelligence & Data Analytics  
+**Status:** Completed
