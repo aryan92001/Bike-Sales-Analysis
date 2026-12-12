@@ -1,7 +1,5 @@
 # Bike Sales Analysis | Power BI Dashboard
 
-## Skills Used
-
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Data Visualization](https://img.shields.io/badge/Data%20Visualization-3498DB?style=for-the-badge)
 ![Dashboard Design](https://img.shields.io/badge/Dashboard%20Design-8E44AD?style=for-the-badge)
